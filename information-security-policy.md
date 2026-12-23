@@ -72,8 +72,12 @@ necessary to perform their job functions.
 All systems and applications must enforce the following minimum
 authentication standards:
 
-- Passwords must be a minimum of 12 characters and include uppercase,
-  lowercase, numbers, and special characters
+- Passwords must be a minimum of 15 characters when used as the only
+  factor, or 12 characters when used with multi-factor authentication
+- New passwords must be checked against a list of common, expected, and
+  compromised passwords. Mixed character types and scheduled password
+  changes must not be required, except as described in section 3.8 of
+  the Access Control Policy
 - Multi-factor authentication (MFA) is required for all remote access,
   privileged accounts, and systems containing Confidential information
 - Passwords must not be reused within the last 12 cycles
