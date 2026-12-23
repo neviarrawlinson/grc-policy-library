@@ -61,8 +61,9 @@ necessary to perform their job functions.
   relevant system owner and the user's direct manager
 - Access must be reviewed quarterly for all systems containing
   Confidential information
-- Access must be revoked within 24 hours of employee termination or
-  role change that eliminates the need for access
+- Access must be revoked within 24 hours of employee termination, or
+  of the effective date of a role change that eliminates the need for
+  access
 - Shared accounts and generic credentials are prohibited
 - Privileged access must be reviewed monthly and justified in writing
 

@@ -76,10 +76,12 @@ obtained and documented.
   and must be documented and approved as an exception
 
 **Account modification:**
-- Access changes resulting from role changes must be processed within
-  3 business days of the role change
 - Access that is no longer required due to a role change must be
-  revoked — not simply left inactive
+  revoked within 24 hours of the effective date of the change — not
+  simply left inactive
+- New access needed for the new role must follow the access request
+  process in section 3.2 and be processed within 3 business days of
+  approval
 
 **Account termination:**
 - All access must be revoked within 24 hours of employee termination
