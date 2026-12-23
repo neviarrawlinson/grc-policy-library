@@ -166,13 +166,26 @@ factors where feasible.
 Where passwords are used as an authentication factor they must meet
 the following minimum standards:
 
-- Minimum length of 12 characters
-- Must include at least one uppercase letter, one lowercase letter,
-  one number, and one special character
-- Must not include the user's name, username, or common dictionary words
+- Minimum length of 15 characters when a password is the only factor,
+  or 12 characters when it is used with MFA
+- Systems must accept passwords of at least 64 characters, including
+  spaces and all printable characters
+- Systems must not require a mix of uppercase, lowercase, numbers, or
+  special characters
+- New passwords must be checked against a list of common, expected, and
+  compromised passwords, including the user's name and username, and
+  rejected if they match
+- Scheduled password changes must not be required for user accounts
+- Systems must allow password managers and autofill
+- Password hints visible before sign-in and security questions must
+  not be used
 - Must not be reused within the last 12 password cycles
 - Must not be shared with any other person under any circumstances
 - Must be changed immediately upon any suspicion of compromise
+
+If a contract, regulation, or standard that applies to the organization
+requires scheduled password changes or character rules, follow it for
+the systems in scope and record the reason.
 
 Systems must enforce account lockout after 5 consecutive failed
 login attempts. Lockout duration must be a minimum of 15 minutes
