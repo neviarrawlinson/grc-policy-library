@@ -26,7 +26,7 @@ Every template in this library is:
 | Policy | Description | Frameworks |
 |---|---|---|
 | [Information Security Policy](./information-security-policy.md) | Foundational policy covering classification, access, authentication, data handling, incident reporting, and vendor security | ISO 27001, NIST CSF, SOC 2 |
-| [Access Control Policy](./access-control-policy.md) | Detailed access control standards covering least privilege, provisioning, PAM, access reviews, MFA, and third-party access | ISO 27001 A.9, NIST AC, SOC 2 CC6 |
+| [Access Control Policy](./access-control-policy.md) | Detailed access control standards covering least privilege, provisioning, PAM, access reviews, MFA, and third-party access | ISO 27001:2022 A.5.15 to A.5.18 and A.8.2 to A.8.5, NIST SP 800-53 AC, SOC 2 CC6 |
 | [Acceptable Use Policy](./acceptable-use-policy.md) | Comprehensive acceptable use standards covering devices, internet, email, remote work, social media, AI tools, and monitoring | ISO 27001, NIST CSF, SOC 2 |
 
 ---

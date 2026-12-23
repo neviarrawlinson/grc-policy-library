@@ -93,8 +93,20 @@ impact.
 
 ## 5. Incident Response Lifecycle
 
-This policy follows the six-phase incident response
-lifecycle defined in NIST SP 800-61 Revision 2.
+This policy organizes incident response into six phases. It
+draws on NIST SP 800-61 Revision 3, which groups response
+activities by the NIST Cybersecurity Framework (CSF) 2.0
+Functions and lets organizations use the lifecycle model that
+suits them best.
+
+| Phase in this policy | Related CSF 2.0 Functions |
+|---|---|
+| Preparation | Govern, Identify, Protect |
+| Detection and Analysis | Detect, Identify (Improvement) |
+| Containment | Respond, Identify (Improvement) |
+| Eradication | Respond, Identify (Improvement) |
+| Recovery | Recover, Identify (Improvement) |
+| Post-Incident Activity | Identify (Improvement) |
 
 ### 5.1 Preparation
 
@@ -360,8 +372,8 @@ requirement affecting incident response obligations.
 - Business Continuity Policy
 - Data Classification Standard
 - Vendor Management Policy
-- NIST SP 800-61 Rev. 2 — Computer Security Incident
-  Handling Guide
+- NIST SP 800-61 Rev. 3 — Incident Response Recommendations
+  and Considerations for Cybersecurity Risk Management
 
 ---
 
