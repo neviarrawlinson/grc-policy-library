@@ -65,7 +65,8 @@ necessary to perform their job functions.
   of the effective date of a role change that eliminates the need for
   access
 - Shared accounts and generic credentials are prohibited
-- Privileged access must be reviewed monthly and justified in writing
+- Privileged access must be reviewed at least quarterly, and monthly for
+  the most sensitive systems, and justified in writing
 
 ### 3.3 Authentication Requirements
 
@@ -78,9 +79,9 @@ authentication standards:
   compromised passwords. Mixed character types and scheduled password
   changes must not be required, except as described in section 3.8 of
   the Access Control Policy
-- Multi-factor authentication (MFA) is required for all remote access,
-  privileged accounts, and systems containing Confidential information
-- Passwords must not be reused within the last 12 cycles
+- Multi-factor authentication (MFA) is required for all users on all
+  systems. Any exception must be approved under section 5
+- New passwords must not match any of the last 5 passwords
 - Account lockout must be enforced after 5 failed login attempts
 - Default vendor credentials must be changed before any system is
   placed into production

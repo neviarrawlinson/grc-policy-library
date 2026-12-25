@@ -103,7 +103,8 @@ requires elevated controls beyond standard user access.
   security team
 - All privileged access activity must be logged and logs must be
   retained for a minimum of 12 months
-- Privileged access must be reviewed monthly
+- Privileged access must be reviewed at least quarterly, and monthly
+  for the most sensitive systems
 - Just-in-time access is preferred over standing privileged access
   where technically feasible
 - Shared privileged accounts are prohibited. Each privileged user
@@ -133,7 +134,7 @@ appropriate and necessary.
 |---|---|---|
 | Standard user access — Confidential systems | Quarterly | System owner |
 | Standard user access — Internal systems | Semi-annually | System owner |
-| Privileged access — all systems | Monthly | Security team |
+| Privileged access — all systems | Quarterly, or monthly for the most sensitive systems | Security team |
 | Third-party and vendor access | Quarterly | System owner |
 | Remote access | Monthly | IT and security team |
 | Service account access | Quarterly | System owner |
@@ -149,12 +150,14 @@ purposes for a minimum of 3 years.
 
 ### 3.7 Multi-Factor Authentication
 
-Multi-factor authentication (MFA) is required for:
-- All remote access to organizational systems
-- All privileged accounts
-- All systems containing Confidential information
-- All cloud-based systems and SaaS applications
-- All email systems accessible externally
+Multi-factor authentication (MFA) is required for all users on all
+organizational systems. This includes remote access, privileged
+accounts, cloud-based systems and SaaS applications, and email.
+
+An account or system that cannot use MFA, such as a non-interactive
+service account, needs an approved exception under section 5 with
+compensating controls. Remote access has no exceptions, as stated in
+section 3.5.
 
 MFA must use an approved second factor — authenticator application,
 hardware token, or SMS where no stronger option is available. SMS
@@ -179,7 +182,7 @@ the following minimum standards:
 - Systems must allow password managers and autofill
 - Password hints visible before sign-in and security questions must
   not be used
-- Must not be reused within the last 12 password cycles
+- Must not match any of the last 5 passwords
 - Must not be shared with any other person under any circumstances
 - Must be changed immediately upon any suspicion of compromise
 
