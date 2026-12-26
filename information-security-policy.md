@@ -59,8 +59,7 @@ necessary to perform their job functions.
 
 - All access requests must be formally submitted and approved by the
   relevant system owner and the user's direct manager
-- Access must be reviewed quarterly for all systems containing
-  Confidential information
+- Access must be reviewed at least quarterly for all systems
 - Access must be revoked within 24 hours of employee termination, or
   of the effective date of a role change that eliminates the need for
   access

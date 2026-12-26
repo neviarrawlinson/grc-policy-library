@@ -128,12 +128,12 @@ and requires additional controls.
 ### 3.6 Access Reviews
 
 Access must be reviewed on a regular cadence to ensure it remains
-appropriate and necessary.
+appropriate and necessary. Quarterly means at least every 90 days.
 
 | Access Type | Review Frequency | Reviewer |
 |---|---|---|
 | Standard user access — Confidential systems | Quarterly | System owner |
-| Standard user access — Internal systems | Semi-annually | System owner |
+| Standard user access — Internal systems | Quarterly | System owner |
 | Privileged access — all systems | Quarterly, or monthly for the most sensitive systems | Security team |
 | Third-party and vendor access | Quarterly | System owner |
 | Remote access | Monthly | IT and security team |
